@@ -596,7 +596,7 @@ if seccion == "🏠 Inicio":
     c2.metric("Turnos", "3", "Mañana · Tarde · Noche")
     c3.metric("Carreras demo", str(len(CATALOGO)), "Catálogo ilustrativo")
     st.markdown("### ¿Qué deseas consultar?")
-    accesos = st.columns(4)
+    accesos = st.columns(3)
     accesos_data = [
         ("🎓 Carreras", "🎓 Carreras"),
         ("📘 Cursos", "📘 Cursos"),
