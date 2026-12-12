@@ -423,6 +423,7 @@ def mostrar_encabezado():
     col1, col2 = st.columns([1, 3])
     with col1:
         try:
+            st.markdown("<div style='height: 60px;'></div>", unsafe_allow_html=True)
             st.image("SAE_logo_transparente.png", use_container_width=True)
         except Exception:
             st.markdown("<div class='sae-card'><h2>🎓 SAE 2.0</h2></div>", unsafe_allow_html=True)
