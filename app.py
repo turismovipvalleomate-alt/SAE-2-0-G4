@@ -583,9 +583,14 @@ if seccion == "🏠 Inicio":
     st.write("Explora los módulos del SAE 2.0 y realiza una consulta de prueba.")
     st.markdown("## 💬 ¿NECESITAS INFORMACIÓN?")
 
-if st.button("🚀 HACER UNA CONSULTA AHORA", type="primary", use_container_width=True):
-    st.session_state["menu_sae"] = "💬 Asistente virtual"
-    st.rerun()
+    st.button(
+        "🚀 HACER UNA CONSULTA AHORA",
+        type="primary",
+        use_container_width=True,
+        on_click=lambda: st.session_state.update(
+            {"menu_sae": "💬 Asistente virtual"}
+        )
+    )
     c1, c2, c3 = st.columns(3)
     c1.metric("Módulos", "8", "Interacción académica")
     c2.metric("Turnos", "3", "Mañana · Tarde · Noche")
