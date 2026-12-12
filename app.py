@@ -581,6 +581,11 @@ if seccion == "🏠 Inicio":
     mostrar_encabezado()
     st.subheader("¡Bienvenido! 👋")
     st.write("Explora los módulos del SAE 2.0 y realiza una consulta de prueba.")
+    st.markdown("## 💬 ¿NECESITAS INFORMACIÓN?")
+
+if st.button("🚀 HACER UNA CONSULTA AHORA", type="primary", use_container_width=True):
+    st.session_state["menu_sae"] = "💬 Asistente virtual"
+    st.rerun()
     c1, c2, c3 = st.columns(3)
     c1.metric("Módulos", "8", "Interacción académica")
     c2.metric("Turnos", "3", "Mañana · Tarde · Noche")
@@ -591,8 +596,7 @@ if seccion == "🏠 Inicio":
         ("🎓 Carreras", "🎓 Carreras"),
         ("📘 Cursos", "📘 Cursos"),
         ("🕒 Horarios", "🕒 Turnos y horarios"),
-        ("💬 Hacer una consulta", "💬 Asistente virtual")
-    ]
+      ]
    
     for col, (etiqueta, destino) in zip(accesos, accesos_data):
         with col:
